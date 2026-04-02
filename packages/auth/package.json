@@ -1,0 +1,25 @@
+{
+  "name": "@income-forecaster/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@better-auth/expo": "catalog:",
+    "@income-forecaster/db": "workspace:*",
+    "@income-forecaster/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@income-forecaster/config": "workspace:*",
+    "typescript": "^5"
+  }
+}

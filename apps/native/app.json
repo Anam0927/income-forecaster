@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "scheme": "income-forecaster",
+    "userInterfaceStyle": "automatic",
+    "orientation": "default",
+    "web": {
+      "bundler": "metro"
+    },
+    "name": "income-forecaster",
+    "slug": "income-forecaster",
+    "plugins": ["expo-font"],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

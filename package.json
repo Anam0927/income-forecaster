@@ -1,0 +1,36 @@
+{
+  "name": "income-forecaster",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "dev:native": "turbo -F native dev",
+    "dev:web": "turbo -F web dev",
+    "dev:server": "turbo -F server dev",
+    "db:push": "turbo -F @income-forecaster/db db:push",
+    "db:studio": "turbo -F @income-forecaster/db db:studio",
+    "db:generate": "turbo -F @income-forecaster/db db:generate",
+    "db:migrate": "turbo -F @income-forecaster/db db:migrate",
+    "deploy": "turbo -F @income-forecaster/infra deploy",
+    "destroy": "turbo -F @income-forecaster/infra destroy"
+  },
+  "dependencies": {
+    "@income-forecaster/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251213.0",
+    "@income-forecaster/config": "workspace:*",
+    "@types/bun": "catalog:",
+    "turbo": "^2.8.12",
+    "typescript": "^5"
+  },
+  "packageManager": "pnpm@10.28.2"
+}

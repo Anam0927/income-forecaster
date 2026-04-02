@@ -1,0 +1,3 @@
+{
+  "extends": "@income-forecaster/config/tsconfig.base.json"
+}
