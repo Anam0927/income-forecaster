@@ -1,0 +1,16 @@
+generator kysely {
+  provider = "prisma-kysely"
+
+  output   = "../src/db"
+  fileName = "types.ts"
+}
+
+generator zod {
+  provider = "prisma-zod-generator"
+
+  output = "../src/schemas"
+}
+
+datasource db {
+  provider = "postgresql"
+}

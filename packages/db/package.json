@@ -19,12 +19,13 @@
     "@income-forecaster/env": "workspace:*",
     "@neondatabase/serverless": "^1.0.2",
     "dotenv": "catalog:",
-    "drizzle-orm": "^0.45.1",
+    "prisma-kysely": "^3.1.0",
+    "prisma-zod-generator": "^2.1.4",
     "zod": "catalog:"
   },
   "devDependencies": {
     "@income-forecaster/config": "workspace:*",
-    "drizzle-kit": "^0.31.8",
+    "prisma": "^7.6.0",
     "typescript": "^5"
   }
 }
