@@ -14,6 +14,7 @@
     "@income-forecaster/auth": "workspace:*",
     "@income-forecaster/db": "workspace:*",
     "@income-forecaster/env": "workspace:*",
+    "@sinclair/typebox": "^0.34.49",
     "better-auth": "catalog:",
     "dotenv": "catalog:",
     "elysia": "^1.4.21",
