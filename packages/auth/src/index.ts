@@ -1,26 +1,13 @@
-import { expo } from "@better-auth/expo";
-import { createDb } from "@income-forecaster/db";
-import * as schema from "@income-forecaster/db/schema/auth";
 import { env } from "@income-forecaster/env/server";
 import { betterAuth } from "better-auth";
-import { drizzleAdapter } from "better-auth/adapters/drizzle";
+import { Pool } from "pg";
 
 export function createAuth() {
-  const db = createDb();
-
   return betterAuth({
-    database: drizzleAdapter(db, {
-      provider: "pg",
-
-      schema: schema,
+    database: new Pool({
+      connectionString: env.DATABASE_URL,
     }),
-    trustedOrigins: [
-      env.CORS_ORIGIN,
-      "income-forecaster://",
-      ...(env.NODE_ENV === "development"
-        ? ["exp://", "exp://**", "exp://192.168.*.*:*/**", "http://localhost:8081"]
-        : []),
-    ],
+    trustedOrigins: [env.CORS_ORIGIN],
     emailAndPassword: {
       enabled: true,
     },
@@ -33,7 +20,6 @@ export function createAuth() {
         httpOnly: true,
       },
     },
-    plugins: [expo()],
   });
 }
 

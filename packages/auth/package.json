@@ -11,15 +11,15 @@
   },
   "scripts": {},
   "dependencies": {
-    "@better-auth/expo": "catalog:",
-    "@income-forecaster/db": "workspace:*",
     "@income-forecaster/env": "workspace:*",
     "better-auth": "catalog:",
     "dotenv": "catalog:",
+    "pg": "^8.20.0",
     "zod": "catalog:"
   },
   "devDependencies": {
     "@income-forecaster/config": "workspace:*",
+    "@types/pg": "^8.20.0",
     "typescript": "^5"
   }
 }
