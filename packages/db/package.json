@@ -10,7 +10,8 @@
     }
   },
   "scripts": {
-    "db:generate": "prisma generate"
+    "db:generate": "prisma generate",
+    "fmt": "oxfmt"
   },
   "dependencies": {
     "@income-forecaster/env": "workspace:*",

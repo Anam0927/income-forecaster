@@ -9,7 +9,9 @@
       "default": "./src/*.ts"
     }
   },
-  "scripts": {},
+  "scripts": {
+    "fmt": "oxfmt"
+  },
   "dependencies": {
     "@income-forecaster/env": "workspace:*",
     "better-auth": "catalog:",

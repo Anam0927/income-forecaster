@@ -1,6 +1,6 @@
-import { env } from "@income-forecaster/env/server";
-import { betterAuth } from "better-auth";
-import { Pool } from "pg";
+import { env } from '@income-forecaster/env/server'
+import { betterAuth } from 'better-auth'
+import { Pool } from 'pg'
 
 export function createAuth() {
   return betterAuth({
@@ -15,12 +15,12 @@ export function createAuth() {
     baseURL: env.BETTER_AUTH_URL,
     advanced: {
       defaultCookieAttributes: {
-        sameSite: "none",
+        sameSite: 'none',
         secure: true,
         httpOnly: true,
       },
     },
-  });
+  })
 }
 
-export const auth = createAuth();
+export const auth = createAuth()

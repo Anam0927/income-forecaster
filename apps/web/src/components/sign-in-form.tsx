@@ -1,25 +1,25 @@
-import { Button } from "@income-forecaster/ui/components/button";
-import { Input } from "@income-forecaster/ui/components/input";
-import { Label } from "@income-forecaster/ui/components/label";
-import { useForm } from "@tanstack/react-form";
-import { useNavigate } from "@tanstack/react-router";
-import { toast } from "sonner";
-import z from "zod";
+import { Button } from '@income-forecaster/ui/components/button'
+import { Input } from '@income-forecaster/ui/components/input'
+import { Label } from '@income-forecaster/ui/components/label'
+import { useForm } from '@tanstack/react-form'
+import { useNavigate } from '@tanstack/react-router'
+import { toast } from 'sonner'
+import z from 'zod'
 
-import { authClient } from "@/lib/auth-client";
+import { authClient } from '@/lib/auth-client'
 
-import Loader from "./loader";
+import Loader from './loader'
 
 export default function SignInForm({ onSwitchToSignUp }: { onSwitchToSignUp: () => void }) {
   const navigate = useNavigate({
-    from: "/",
-  });
-  const { isPending } = authClient.useSession();
+    from: '/',
+  })
+  const { isPending } = authClient.useSession()
 
   const form = useForm({
     defaultValues: {
-      email: "",
-      password: "",
+      email: '',
+      password: '',
     },
     onSubmit: async ({ value }) => {
       await authClient.signIn.email(
@@ -30,37 +30,37 @@ export default function SignInForm({ onSwitchToSignUp }: { onSwitchToSignUp: () 
         {
           onSuccess: () => {
             navigate({
-              to: "/dashboard",
-            });
-            toast.success("Sign in successful");
+              to: '/dashboard',
+            })
+            toast.success('Sign in successful')
           },
           onError: (error) => {
-            toast.error(error.error.message || error.error.statusText);
+            toast.error(error.error.message || error.error.statusText)
           },
         },
-      );
+      )
     },
     validators: {
       onSubmit: z.object({
-        email: z.email("Invalid email address"),
-        password: z.string().min(8, "Password must be at least 8 characters"),
+        email: z.email('Invalid email address'),
+        password: z.string().min(8, 'Password must be at least 8 characters'),
       }),
     },
-  });
+  })
 
   if (isPending) {
-    return <Loader />;
+    return <Loader />
   }
 
   return (
-    <div className="mx-auto w-full mt-10 max-w-md p-6">
+    <div className="mx-auto mt-10 w-full max-w-md p-6">
       <h1 className="mb-6 text-center text-3xl font-bold">Welcome Back</h1>
 
       <form
         onSubmit={(e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          form.handleSubmit();
+          e.preventDefault()
+          e.stopPropagation()
+          form.handleSubmit()
         }}
         className="space-y-4"
       >
@@ -115,7 +115,7 @@ export default function SignInForm({ onSwitchToSignUp }: { onSwitchToSignUp: () 
         >
           {({ canSubmit, isSubmitting }) => (
             <Button type="submit" className="w-full" disabled={!canSubmit || isSubmitting}>
-              {isSubmitting ? "Submitting..." : "Sign In"}
+              {isSubmitting ? 'Submitting...' : 'Sign In'}
             </Button>
           )}
         </form.Subscribe>
@@ -131,5 +131,5 @@ export default function SignInForm({ onSwitchToSignUp }: { onSwitchToSignUp: () 
         </Button>
       </div>
     </div>
-  );
+  )
 }

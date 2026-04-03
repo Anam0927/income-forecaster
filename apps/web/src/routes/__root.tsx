@@ -1,10 +1,10 @@
-import { Toaster } from "@income-forecaster/ui/components/sonner";
-import { HeadContent, Outlet, Scripts, createRootRouteWithContext } from "@tanstack/react-router";
-import { TanStackRouterDevtools } from "@tanstack/react-router-devtools";
+import { Toaster } from '@income-forecaster/ui/components/sonner'
+import { HeadContent, Outlet, Scripts, createRootRouteWithContext } from '@tanstack/react-router'
+import { TanStackRouterDevtools } from '@tanstack/react-router-devtools'
 
-import Header from "../components/header";
+import Header from '../components/header'
 
-import appCss from "../index.css?url";
+import appCss from '../index.css?url'
 
 export interface RouterAppContext {}
 
@@ -12,26 +12,26 @@ export const Route = createRootRouteWithContext<RouterAppContext>()({
   head: () => ({
     meta: [
       {
-        charSet: "utf-8",
+        charSet: 'utf-8',
       },
       {
-        name: "viewport",
-        content: "width=device-width, initial-scale=1",
+        name: 'viewport',
+        content: 'width=device-width, initial-scale=1',
       },
       {
-        title: "My App",
+        title: 'My App',
       },
     ],
     links: [
       {
-        rel: "stylesheet",
+        rel: 'stylesheet',
         href: appCss,
       },
     ],
   }),
 
   component: RootDocument,
-});
+})
 
 function RootDocument() {
   return (
@@ -49,5 +49,5 @@ function RootDocument() {
         <Scripts />
       </body>
     </html>
-  );
+  )
 }

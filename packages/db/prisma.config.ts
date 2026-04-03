@@ -1,16 +1,16 @@
-import dotenv from "dotenv";
-import { defineConfig } from "prisma/config";
+import dotenv from 'dotenv'
+import { defineConfig } from 'prisma/config'
 
 dotenv.config({
-  path: "../../apps/server/.env",
-});
+  path: '../../apps/server/.env',
+})
 
 export default defineConfig({
-  schema: "prisma/schema.prisma",
+  schema: 'prisma/schema.prisma',
   migrations: {
-    path: "prisma/migrations",
+    path: 'prisma/migrations',
   },
   datasource: {
-    url: process.env["DATABASE_DIRECT_URL"],
+    url: process.env['DATABASE_DIRECT_URL'],
   },
-});
+})

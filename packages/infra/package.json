@@ -6,7 +6,8 @@
     "dev": "alchemy dev",
     "deploy": "alchemy deploy",
     "destroy": "alchemy destroy",
-    "alchemy": "alchemy"
+    "alchemy": "alchemy",
+    "fmt": "oxfmt"
   },
   "dependencies": {
     "dotenv": "catalog:",
