@@ -9,7 +9,8 @@
     "./native": "./src/native.ts"
   },
   "scripts": {
-    "fmt": "oxfmt"
+    "fmt": "oxfmt",
+    "lint": "oxlint --fix"
   },
   "dependencies": {
     "@t3-oss/env-core": "^0.13.1",
@@ -20,6 +21,7 @@
     "@income-forecaster/config": "workspace:*",
     "@income-forecaster/infra": "workspace:*",
     "@types/bun": "catalog:",
+    "oxlint": "^1.58.0",
     "typescript": "^5"
   }
 }

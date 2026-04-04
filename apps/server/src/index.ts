@@ -3,7 +3,7 @@ import { auth } from '@income-forecaster/auth'
 import { env } from '@income-forecaster/env/server'
 import { Elysia } from 'elysia'
 
-const app = new Elysia()
+const _app = new Elysia()
   .use(
     cors({
       origin: env.CORS_ORIGIN,

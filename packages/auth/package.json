@@ -10,7 +10,8 @@
     }
   },
   "scripts": {
-    "fmt": "oxfmt"
+    "fmt": "oxfmt",
+    "lint": "oxlint --fix"
   },
   "dependencies": {
     "@income-forecaster/env": "workspace:*",
@@ -22,6 +23,7 @@
   "devDependencies": {
     "@income-forecaster/config": "workspace:*",
     "@types/pg": "^8.20.0",
+    "oxlint": "^1.58.0",
     "typescript": "^5"
   }
 }

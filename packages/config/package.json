@@ -2,11 +2,14 @@
   "name": "@income-forecaster/config",
   "version": "0.0.0",
   "private": true,
+  "type": "module",
   "exports": {
-    ".": "./base.ts"
+    ".": "./base.ts",
+    "./tsconfig.base.json": "./tsconfig.base.json"
   },
   "scripts": {
-    "fmt": "oxfmt"
+    "fmt": "oxfmt",
+    "lint": "oxlint --fix"
   },
   "dependencies": {
     "oxlint": "^1.58.0"

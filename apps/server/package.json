@@ -8,7 +8,8 @@
     "compile": "bun build --compile --minify --sourcemap --bytecode ./src/index.ts --outfile server",
     "dev": "bun run --hot src/index.ts",
     "fmt": "oxfmt",
-    "start": "bun run dist/index.mjs"
+    "start": "bun run dist/index.mjs",
+    "lint": "oxlint --fix"
   },
   "dependencies": {
     "@elysiajs/cors": "^1.4.1",
@@ -24,6 +25,7 @@
   "devDependencies": {
     "@income-forecaster/config": "workspace:*",
     "@types/bun": "catalog:",
+    "oxlint": "^1.58.0",
     "tsdown": "^0.16.5",
     "typescript": "^5"
   }

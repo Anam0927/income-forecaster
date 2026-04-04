@@ -12,13 +12,11 @@
     "check-types": "turbo check-types",
     "dev:web": "turbo -F web dev",
     "dev:server": "turbo -F server dev",
-    "db:push": "turbo -F @income-forecaster/db db:push",
-    "db:studio": "turbo -F @income-forecaster/db db:studio",
     "db:generate": "turbo -F @income-forecaster/db db:generate",
-    "db:migrate": "turbo -F @income-forecaster/db db:migrate",
     "deploy": "turbo -F @income-forecaster/infra deploy",
     "destroy": "turbo -F @income-forecaster/infra destroy",
-    "fmt": "turbo fmt"
+    "fmt": "turbo fmt",
+    "lint": "turbo lint"
   },
   "dependencies": {
     "@income-forecaster/env": "workspace:*",

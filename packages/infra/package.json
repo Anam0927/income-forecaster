@@ -7,7 +7,8 @@
     "deploy": "alchemy deploy",
     "destroy": "alchemy destroy",
     "alchemy": "alchemy",
-    "fmt": "oxfmt"
+    "fmt": "oxfmt",
+    "lint": "oxlint --fix"
   },
   "dependencies": {
     "dotenv": "catalog:",
@@ -16,6 +17,7 @@
   "devDependencies": {
     "@income-forecaster/config": "workspace:*",
     "alchemy": "catalog:",
+    "oxlint": "^1.58.0",
     "typescript": "^5"
   }
 }
